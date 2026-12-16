@@ -10,7 +10,7 @@ void student_mod(st **hptr)
 
     char search_choice;
     char modify_choice;
-    char name[20] = "";
+    char name[50] = "";
     int roll;
     float percentage = 0;
 
