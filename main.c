@@ -9,7 +9,7 @@ int main()
     {
               	    
    printf("\n              +--------------------------------------------------+\n"
-               "              | STUDENT RECORD MENU (project by V26CE3G3)   |\n"
+               "              | STUDENT RECORD MENU (project by V26CE3G3)        |\n"
                "              | A/a : Add New Record                             |\n"
                "              | D/d : Delete a Record                            |\n"
                "              | S/s : Show the List                              |\n"
